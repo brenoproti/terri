@@ -12,7 +12,7 @@ Site da **Térri**, estúdio de marketing imobiliário (branding, conteúdo, tr�
 - **Hero:** cena presa na tela que se constrói com a rolagem: curvas de nível → lote demarcado → planta → prédio em lajes que acende andar por andar. Tudo em SVG + CSS 3D, sem imagem. Com `prefers-reduced-motion` a cena aparece pronta e parada.
 - **Cada seção é um objeto do mercado imobiliário:** estúdio = ficha técnica; serviços = pranchas de arquitetura com carimbo; processo = memorial descritivo; projetos = placas de obra; clientes = tapume com logos em estêncil; contato = ficha de visita do plantão; rodapé = carimbo de prancha.
 - Paleta: fundo `#141210`, laranja `#F97316`, papel `#ECE6DA`. Laranja sobre papel usa `#A34405` (contraste AA).
-- Fontes: Bricolage Grotesque (títulos), Geist (texto), IBM Plex Mono (voz técnica), Big Shoulders Stencil (só no tapume).
+- Fontes: Bricolage Grotesque (títulos), Geist (texto), IBM Plex Mono (voz técnica), Bricolage também no tapume e no carimbo (a Big Shoulders Stencil foi trocada em 30/11).
 
 ## Estrutura
 ```

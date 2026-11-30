@@ -123,6 +123,9 @@ function erguerPlacas() {
   });
 }
 
+// Desligado por enquanto para ver a animação da ficha enviada; o link do cartão continua levando ao WhatsApp.
+const ABRIR_WHATSAPP = false;
+
 function iniciarFicha() {
   const form = document.getElementById('ficha');
   const { nome, whats } = form.elements;
@@ -174,7 +177,7 @@ function iniciarFicha() {
     ].filter(Boolean);
     const url = `https://wa.me/5531992520403?text=${encodeURIComponent(linhas.join('\n'))}`;
     document.getElementById('fichaLink').href = url; // se o navegador bloquear a janela, o link abre
-    open(url, '_blank', 'noopener');
+    if (ABRIR_WHATSAPP) open(url, '_blank', 'noopener');
     enviada.hidden = false;
     enviada.focus();
   });

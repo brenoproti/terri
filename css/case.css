@@ -116,7 +116,7 @@
   border-top: 6px solid var(--laranja);
 }
 .case-band__kicker { font: 500 .8125rem/1 var(--f-tecnica); color: var(--laranja); margin: 0 0 1rem; }
-.case-band__text { font: 800 clamp(3.25rem, 11vw, 9rem)/.9 var(--f-estencil); color: var(--papel); margin: 0; }
+.case-band__text { font: 500 clamp(3.25rem, 10vw, 8rem)/.95 var(--f-display); letter-spacing: -.04em; color: var(--papel); margin: 0; }
 
 /* ---------- ficha técnica ---------- */
 .case-spec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: stretch; }

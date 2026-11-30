@@ -18,7 +18,6 @@
   --f-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --f-corpo: 'Geist', system-ui, sans-serif;
   --f-tecnica: 'IBM Plex Mono', ui-monospace, monospace;
-  --f-estencil: 'Big Shoulders Stencil Display', 'Bricolage Grotesque', sans-serif;
 
   /* em telas largas (ultrawide), o conteúdo fica em até 1480px no centro e só os fundos vão até a borda */
   --margem: max(clamp(1rem, 5vw, 4.5rem), calc((100vw - 1480px) / 2));
@@ -565,9 +564,9 @@ html.lenis, html.lenis body { height: auto; }
   border-top: 6px solid var(--laranja);
 }
 .tapume__titulo {
-  font: 800 clamp(2.75rem, 8vw, 7rem)/.95 var(--f-estencil);
-  color: var(--papel); letter-spacing: .005em;
-  max-width: 16ch; margin: 0 0 clamp(2.5rem, 5vw, 4rem) calc(var(--borda) + var(--tw) * .121 + clamp(1rem, 2vw, 2rem));
+  font: 500 clamp(2.75rem, 7vw, 6.5rem)/.98 var(--f-display);
+  color: var(--papel); letter-spacing: -.035em;
+  max-width: 15ch; text-wrap: balance; margin: 0 0 clamp(2.5rem, 5vw, 4rem) calc(var(--borda) + var(--tw) * .121 + clamp(1rem, 2vw, 2rem));
 }
 .tapume__marcas {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -691,9 +690,9 @@ html.lenis, html.lenis body { height: auto; }
 }
 .ficha-visita__enviada[hidden] { display: none; }
 .ficha-visita__enviada p { max-width: 24rem; margin: 0; color: var(--tinta); }
-.ficha-visita__enviada a { color: var(--laranja-escuro); font-weight: 600; text-underline-offset: 3px; }
+.ficha-visita__enviada a { display: block; margin-top: .35rem; color: var(--laranja-escuro); font-weight: 600; text-underline-offset: 3px; }
 .carimbo-enviado {
-  font: 800 clamp(2.5rem, 6vw, 3.5rem)/1 var(--f-estencil); color: var(--laranja-escuro) !important;
+  font: 700 clamp(2.25rem, 5vw, 3rem)/1 var(--f-display); letter-spacing: -.03em; color: var(--laranja-escuro) !important;
   border: 4px solid currentColor; border-radius: 14px; padding: .4rem 1.1rem;
   transform: rotate(-7deg); animation: carimbar .45s var(--ease-out) both;
 }
