@@ -13,7 +13,7 @@ A ideia partiu de um dos pilares da Térri, dominar território através do bran
 O vídeo mostra um pouco, mas vale abrir no computador e rolar devagar:
 https://preview-terri.brenomproti.workers.dev
 
-Vamos colocar seu site no ar? Não tem nenhum custo pra você, é só a gente ajustar juntos o design e o conteúdo do jeito que você quiser.
+A ideia é a gente retomar o site da Térri. Como é uma prévia, dá pra ajustar tudo do jeito que você quiser: conteúdo, fotos e até o estilo do design. Estou à disposição pra apoiar no que precisar e colocar o site no ar, sem nenhum custo pra você.
 
 O que achou?
 
