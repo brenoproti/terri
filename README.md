@@ -4,7 +4,7 @@ Site da **Térri**, estúdio de marketing imobiliário (branding, conteúdo, tr�
 
 - Instagram: [@terriestudio](https://www.instagram.com/terriestudio/)
 - E-mail no site: contato@terri.com.br
-- WhatsApp do site e do formulário: 55 31 99252-0403 (último número passado no briefing, maio/2026)
+- Dani (dona): WhatsApp 55 31 99252-0403, o mesmo número do site e do formulário (confirmado em 30/11/2026). Sócia/equipe: Lilian.
 - Repositório privado: `brenoproti/terri`
 
 ## Conceito da v2 (branch `v2`, 30/11/2026)
@@ -52,6 +52,12 @@ npx --yes wrangler@4 deploy --name preview-terri --assets /tmp/dist-terri --comp
 ## Artes
 As 5 peças de `arte/PROMPTS.md` foram geradas no ChatGPT (saíram melhores que no Gemini: luz laranja de verdade). O material saiu bege, não branco: peças novas devem seguir esse tom, anexando `img/territorio.jpg` como referência. Originais em `arte/*-orig.png`, tratadas em `img/` (fundo igualado a `#141210` só pelos cantos escuros; o script padrão pintaria o terreno quando ele encosta no canto).
 - O tapume (`img/tapume.jpg`) é esticado só na altura: as emendas ficam em 12,1 / 32 / 51,5 / 70,3 / 89,5% da largura e a grade de logos usa as 4 chapas entre elas. Trocar a foto exige remedir as emendas.
+
+## Status (30/11/2026)
+- Prévia enviada à Dani com o vídeo (`MENSAGEM-DANI.md`). Ela amou ("achei o site super interativo").
+- A Dani e a Lilian estão revendo os serviços da Térri para 2027; vão usar a prévia como base e mandar ajustes aos poucos.
+- Combinado: subir o site o quanto antes, mesmo incompleto, para começar a contar para busca e SEO, e ir atualizando.
+- Antes de ir para produção: religar `ABRIR_WHATSAPP` em `js/home.js` (desligado para ver a animação da ficha), tirar o `noindex`, trocar as `og:image` pela URL final.
 
 ## Pendências
 - Villa Laguna e Alto da Serra não têm nenhuma foto: os cases mostram espaços desenhados no lugar. Pedir material à Térri.
