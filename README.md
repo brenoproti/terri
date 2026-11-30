@@ -38,7 +38,16 @@ python3 -m http.server 8765
 Abrir http://localhost:8765. Site estático, sem build.
 
 ## Publicar
-Ainda não publicado. Prévia e produção a definir (domínio provável: terri.com.br). Antes de publicar, trocar o `og:image` por URL absoluta.
+**Prévia no ar:** https://preview-terri.brenomproti.workers.dev (Worker próprio no Cloudflare, com `noindex`). Publicado em 30/11/2026 a partir da branch `v2`.
+
+Para republicar, monte a pasta só com o que vai ao ar e suba:
+```bash
+rm -rf /tmp/dist-terri && mkdir /tmp/dist-terri
+cp -r index.html favicon.ico css js img src portfolio /tmp/dist-terri/
+printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > /tmp/dist-terri/_headers
+npx --yes wrangler@4 deploy --name preview-terri --assets /tmp/dist-terri --compatibility-date 2026-10-01
+```
+`arte/`, README e CLAUDE.md ficam fora (originais pesados e documentação). As `og:image` apontam para a URL da prévia: ao ir para o domínio definitivo (provável terri.com.br), trocar em `index.html` e `portfolio/*.html` e tirar o `noindex`.
 
 ## Artes
 As 5 peças de `arte/PROMPTS.md` foram geradas no ChatGPT (saíram melhores que no Gemini: luz laranja de verdade). O material saiu bege, não branco: peças novas devem seguir esse tom, anexando `img/territorio.jpg` como referência. Originais em `arte/*-orig.png`, tratadas em `img/` (fundo igualado a `#141210` só pelos cantos escuros; o script padrão pintaria o terreno quando ele encosta no canto).
@@ -48,7 +57,6 @@ As 5 peças de `arte/PROMPTS.md` foram geradas no ChatGPT (saíram melhores que 
 - Villa Laguna e Alto da Serra não têm nenhuma foto: os cases mostram espaços desenhados no lugar. Pedir material à Térri.
 - Alto da Serra mostra métricas (85% vendido em 60 dias, R$ 22 por lead, 1.200+ leads): confirmar se são reais antes de publicar.
 - Confirmar com a Térri: e-mail, número de WhatsApp, se os números do Alto da Serra podem aparecer e as frases das placas de obra ("Aqui a Térri deu nome e marca ao Rarus" etc.).
-- Antes de publicar: `og:image` com URL absoluta.
 
 ## Segredos
 Nenhum. O site não tem backend; o formulário só monta uma mensagem e abre o WhatsApp.
