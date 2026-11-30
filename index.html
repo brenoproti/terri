@@ -1,436 +1,364 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <title>Térri — Marketing Mobiliário</title>
-  <meta name="description" content="Térri é uma agência especializada em marketing imobiliário. Lançamentos, incorporadoras e construtoras vendendo mais com estratégia digital.">
-  <meta property="og:title" content="Térri — Marketing Mobiliário">
-  <meta property="og:description" content="Agência especializada em marketing imobiliário. Lançamentos, incorporadoras e construtoras vendendo mais com estratégia digital.">
+  <title>Térri | Estúdio de marketing imobiliário</title>
+  <meta name="description" content="A Térri é um estúdio de marketing imobiliário. Branding, conteúdo, tráfego e landing pages para construtoras, incorporadoras e loteadoras. Toda venda começa no território.">
+  <meta name="theme-color" content="#141210">
+  <meta property="og:title" content="Térri | Toda venda começa no território">
+  <meta property="og:description" content="Estúdio de marketing imobiliário para construtoras, incorporadoras e loteadoras. Mais de 9 anos e mais de R$ 1 bilhão em VGV lançado.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://preview-terri.brenomproti.workers.dev/img/og.jpg">
+  <meta property="og:url" content="https://preview-terri.brenomproti.workers.dev/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <!-- Prevent FOUC on theme -->
-  <script>
-    (function() {
-      var t = localStorage.getItem('terri-theme');
-      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-    })();
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
-  <!-- Shared SVG symbols -->
-  <svg hidden aria-hidden="true">
-    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
-  </svg>
 
-  <!-- Noise overlay -->
-  <div class="noise" aria-hidden="true"></div>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
 
-  <!-- Header -->
-  <header class="header" id="header">
-    <div class="container header__inner">
-      <a href="#" class="header__logo">
-        <img src="src/logo.png" alt="Térri" class="header__logo-img js-logo-img">
-        <span class="header__logo-text" style="display:none">Térri</span>
-      </a>
-      <nav class="header__nav" id="nav" aria-label="Navegação principal">
-        <ul class="header__nav-list">
-          <li><a href="#sobre" class="header__nav-link">Sobre</a></li>
-          <li><a href="#servicos" class="header__nav-link">Serviços</a></li>
-          <li><a href="#portfolio" class="header__nav-link">Portfólio</a></li>
-          <li><a href="#parceiros" class="header__nav-link">Clientes</a></li>
-          <li><a href="#contato" class="header__nav-link header__nav-link--cta">Fale conosco</a></li>
-        </ul>
-      </nav>
-      <div class="header__actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" type="button">
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-        </button>
-        <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" type="button">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
+  <header class="topo" id="topo">
+    <a href="#" class="topo__marca" aria-label="Térri, início"><img src="src/logo.png" alt="Térri" width="1244" height="333"></a>
+    <button class="topo__menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav class="topo__nav" id="nav" aria-label="Navegação principal">
+      <a href="#sobre">Estúdio</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#portfolio">Projetos</a>
+      <a href="#parceiros">Clientes</a>
+      <a href="#contato" class="topo__cta">Fale com a Térri</a>
+    </nav>
   </header>
 
-  <!-- Mobile nav overlay -->
-  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-    <nav aria-label="Navegação mobile">
-      <ul class="mobile-nav__list">
-        <li><a href="#sobre" class="mobile-nav__link">Sobre</a></li>
-        <li><a href="#servicos" class="mobile-nav__link">Serviços</a></li>
-        <li><a href="#portfolio" class="mobile-nav__link">Portfólio</a></li>
-        <li><a href="#parceiros" class="mobile-nav__link">Clientes</a></li>
-        <li><a href="#contato" class="mobile-nav__link mobile-nav__link--cta">Fale conosco</a></li>
-      </ul>
-    </nav>
-  </div>
+  <main>
 
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <!-- Animated background -->
-    <div class="hero__bg" aria-hidden="true">
-      <div class="hero__aurora"></div>
-      <div class="hero__accent-line"></div>
-      <div class="hero__accent-line hero__accent-line--2"></div>
-    </div>
-
-    <div class="container hero__inner">
-      <div class="hero__content">
-        <p class="hero__tag hero__reveal" data-delay="0">Estúdio de Marketing Imobiliário</p>
-        <h1 class="hero__title">
-          <span class="hero__reveal" data-delay="1">Emoção que move.</span>
-          <span class="hero__reveal hero__title-cycle" data-delay="2">
-            Estratégia que
-            <span class="hero__cycle" id="heroCycle">
-              <span class="hero__cycle-word active">vende.</span>
-              <span class="hero__cycle-word">performa.</span>
-              <span class="hero__cycle-word">conecta.</span>
-            </span>
-          </span>
-        </h1>
-        <div class="hero__actions hero__reveal" data-delay="3">
-          <a href="#contato" class="btn btn--primary">Começar um projeto <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
-          <a href="#portfolio" class="btn btn--outline">Ver nosso trabalho</a>
+    <!-- Cena: território → lote → marca → lançamento -->
+    <section class="cena" id="cena" aria-label="Toda venda começa no território">
+      <div class="cena__palco">
+        <div class="cena__mundo" aria-hidden="true">
+          <div class="plano">
+            <svg class="plano__mapa" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+              <g class="curvas" id="curvas"></g>
+              <g class="lote">
+                <path class="lote__linha" pathLength="1" d="M640 560 L800 556 L804 700 L636 704 Z"/>
+                <path class="lote__cota" d="M640 540 L800 536 M640 534 V546 M800 530 V542"/>
+                <text class="lote__texto" x="720" y="526" text-anchor="middle">16,4 m</text>
+                <path class="lote__cota" d="M824 556 L828 700 M818 556 H830 M822 700 H834"/>
+                <text class="lote__texto" x="846" y="632" transform="rotate(90 846 632)" text-anchor="middle">14,8 m</text>
+                <text class="lote__texto lote__texto--nome" x="636" y="736">lote 07 · 242,7 m²</text>
+              </g>
+              <g class="planta">
+                <path pathLength="1" d="M652 572 H788 V688 H652 Z"/>
+                <path pathLength="1" d="M724 572 V640 M652 640 H700 M748 640 H788 M724 664 V688"/>
+                <path pathLength="1" d="M700 640 A24 24 0 0 1 724 664"/>
+              </g>
+            </svg>
+            <div class="predio" id="predio"></div>
+          </div>
         </div>
-        <ul class="hero__facts hero__reveal" data-delay="4">
-          <li class="hero__fact">
-            <span class="hero__fact-mark" aria-hidden="true">+9</span>
-            <span class="hero__fact-text">anos de experiência em marketing imobiliário</span>
-          </li>
-          <li class="hero__fact">
-            <span class="hero__fact-mark" aria-hidden="true">+1bi</span>
-            <span class="hero__fact-text">em VGV lançado</span>
-          </li>
+
+        <div class="cena__textos">
+          <div class="etapa ativa" data-etapa="0">
+            <h1 class="etapa__titulo">Toda venda começa no território.</h1>
+            <p class="etapa__texto">A Térri é um estúdio de marketing imobiliário. Antes do prédio, lemos o chão: a cidade, o produto e as pessoas que vão morar ali.</p>
+            <div class="etapa__acoes">
+              <a href="#contato" class="botao">Fale com a Térri</a>
+              <a href="#portfolio" class="botao botao--linha">Ver projetos</a>
+            </div>
+          </div>
+          <div class="etapa" data-etapa="1">
+            <p class="etapa__titulo">Cada terreno tem uma história para contar.</p>
+            <p class="etapa__texto">Entendemos a praça, a cultura local e o comportamento de quem compra antes de desenhar qualquer peça.</p>
+          </div>
+          <div class="etapa" data-etapa="2">
+            <p class="etapa__titulo">A marca é a planta do lançamento.</p>
+            <p class="etapa__texto">Naming, identidade, narrativa e conteúdo saem do mesmo traço, com foco em posicionamento e percepção de valor.</p>
+          </div>
+          <div class="etapa" data-etapa="3">
+            <p class="etapa__titulo">O lançamento sobe com direção.</p>
+            <p class="etapa__texto">Do naming ao plantão de vendas, ao lado de quem constrói, incorpora e loteia.</p>
+          </div>
+        </div>
+
+        <ol class="regua" aria-hidden="true">
+          <li class="ativa">território</li><li>lote</li><li>marca</li><li>lançamento</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Estúdio: ficha técnica -->
+    <section class="estudio" id="sobre">
+      <div class="estudio__intro">
+        <p class="rotulo">ficha técnica do estúdio</p>
+        <h2 class="titulo">Não somos uma agência comum.</h2>
+        <p class="estudio__lead">A Térri é um estúdio dedicado ao mercado imobiliário. Entendemos o produto, a cidade e as pessoas para construir marcas com clareza e direção.</p>
+        <p>Nosso trabalho começa na estratégia e orienta identidade, narrativa e conteúdo. Atuamos de perto em cada projeto, para que o empreendimento fale com quem vai morar ou investir naquele lugar.</p>
+      </div>
+      <figure class="arte arte--territorio"><img src="img/territorio.jpg" alt="Maquete de terreno em curvas de nível com um lote demarcado em laranja e um prédio de lajes" width="1672" height="941">
+        <figcaption>maquete de estudo · terreno, lote e volume</figcaption>
+      </figure>
+      <dl class="ficha">
+        <div class="ficha__numero"><dt>Experiência</dt><dd><span>+</span>9 anos</dd><dd class="ficha__nota">no mercado imobiliário</dd></div>
+        <div class="ficha__numero"><dt>Lançamentos</dt><dd><span>+</span>1 bi</dd><dd class="ficha__nota">em reais de VGV lançado</dd></div>
+        <div><dt>Parceiros</dt><dd>Construtoras, incorporadoras e loteadoras</dd></div>
+        <div><dt>Atuação</dt><dd>Todo o Brasil, com agenda seletiva</dd></div>
+      </dl>
+    </section>
+
+    <!-- Serviços: pranchas técnicas -->
+    <section class="servicos" id="servicos">
+      <header class="cabeca">
+        <h2 class="titulo">Tudo o que o seu lançamento precisa para vender rápido</h2>
+        <p class="cabeca__folha">conjunto de 4 pranchas<br>marca · performance · conteúdo · conversão</p>
+      </header>
+      <div class="pranchas">
+        <article class="prancha prancha--mestra">
+          <p class="prancha__cota"><span>do nome ao stand</span></p>
+          <div class="prancha__texto">
+            <h3>Branding de empreendimentos</h3>
+            <p>Naming e identidade visual para lançamentos que se destacam, do conceito criativo ao material de stand e plantão de vendas.</p>
+          </div>
+          <ul><li>Naming e identidade do empreendimento</li><li>Material de stand e plantão</li><li>Apresentação para investidores</li></ul>
+          <table class="carimbo"><tr><th>prancha</th><td>01/04</td></tr><tr><th>assunto</th><td>marca</td></tr></table>
+        </article>
+        <article class="prancha">
+          <p class="prancha__cota"><span>do anúncio ao decorado</span></p>
+          <h3>Tráfego pago imobiliário</h3>
+          <p>Campanhas no Google e na Meta focadas em leads qualificados para o lançamento. Gente pronta para agendar visita ao decorado.</p>
+          <ul><li>Google Ads para empreendimentos</li><li>Meta Ads, Instagram e Facebook</li><li>Remarketing para leads quentes</li></ul>
+          <table class="carimbo"><tr><th>prancha</th><td>02/04</td></tr><tr><th>assunto</th><td>performance</td></tr></table>
+        </article>
+        <article class="prancha">
+          <p class="prancha__cota"><span>do render ao desejo</span></p>
+          <h3>Redes sociais imobiliárias</h3>
+          <p>Conteúdo que gera desejo e urgência. Renders, tours, bastidores de obra e stories que transformam seguidor em comprador.</p>
+          <ul><li>Gestão de Instagram e Facebook</li><li>Conteúdo de lançamento</li><li>Reels e vídeos do empreendimento</li></ul>
+          <table class="carimbo"><tr><th>prancha</th><td>03/04</td></tr><tr><th>assunto</th><td>conteúdo</td></tr></table>
+        </article>
+        <article class="prancha">
+          <p class="prancha__cota"><span>da página ao CRM</span></p>
+          <h3>Landing pages de lançamento</h3>
+          <p>Páginas de captura para cada empreendimento, com renders, plantas, diferenciais e formulário integrado ao CRM.</p>
+          <ul><li>Landing page do empreendimento</li><li>Tour virtual e galeria de renders</li><li>Integração com CRM imobiliário</li></ul>
+          <table class="carimbo"><tr><th>prancha</th><td>04/04</td></tr><tr><th>assunto</th><td>conversão</td></tr></table>
+        </article>
+      </div>
+    </section>
+
+    <!-- Processo: memorial descritivo -->
+    <section class="memorial" id="processo">
+      <header class="memorial__topo">
+        <h2 class="titulo">Memorial descritivo</h2>
+        <p class="memorial__sub">Os três pilares que conduzem cada lançamento com a Térri.</p>
+      </header>
+      <ol class="artigos">
+        <li class="artigo artigo--nota">
+          <p class="artigo__num">art. 1º</p>
+          <div class="artigo__corpo">
+            <h3>Dominar o território por meio do branding</h3>
+            <p>Compreendemos o produto e o lugar onde ele será lançado: a cidade, a cultura local e o comportamento das pessoas, para construir uma narrativa coerente.</p>
+          </div>
+          <p class="artigo__margem">Toda entrega nasce de uma mesma pergunta: o que isso constrói na marca?</p>
+        </li>
+        <li class="artigo">
+          <p class="artigo__num">art. 2º</p>
+          <div class="artigo__corpo">
+            <h3>Caminhar junto com você</h3>
+            <p>Não recebemos um briefing para devolver peças soltas. O estúdio participa de todo o lançamento ao lado do cliente, com proximidade, troca e presença real nas decisões, por meio de uma agenda seletiva.</p>
+          </div>
+          <figure class="arte arte--maos"><img src="img/maos-maquete.jpg" alt="Mãos marcando um lote com lápis laranja enquanto ajustam um prédio sobre a maquete do terreno" width="1672" height="941" loading="lazy"></figure>
+        </li>
+        <li class="artigo artigo--invertido">
+          <p class="artigo__num">art. 3º</p>
+          <div class="artigo__corpo">
+            <h3>O sentir como acelerador de vendas</h3>
+            <p>A decisão de compra, para morar ou investir, também passa pelo campo sensorial e emocional. Criamos experiências que despertam percepção, interesse e conexão real com o produto.</p>
+          </div>
+          <figure class="arte arte--janela" data-acender><img src="img/janela-acesa.jpg" alt="Maquete de prédio à noite com um único apartamento aceso, mostrando sala e mesa de jantar em miniatura" width="1672" height="941" loading="lazy"></figure>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projetos: placas de obra -->
+    <section class="obras" id="portfolio">
+      <header class="cabeca">
+        <h2 class="titulo">Projetos que ganharam forma no território</h2>
+        <p class="cabeca__folha">4 obras em Goiás e Minas Gerais<br>branding e lançamento</p>
+      </header>
+      <div class="placas">
+        <a class="placa" href="portfolio/rarus-by-salles.html">
+          <span class="placa__render" style="background-image:url('src/rarus/card-rarus.jpg')"></span>
+          <div class="placa__painel">
+            <p class="placa__faixa">Aqui a Térri deu nome e marca ao Rarus</p>
+            <h3 class="placa__nome">Rarus by Salles</h3>
+            <p class="placa__linha"><em>local</em>Horto</p>
+            <p class="placa__linha"><em>escopo</em>Estratégia, naming e identidade</p>
+            <p class="placa__linha"><em>conceito</em>“Isso é Rarus”</p>
+            <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="placa" href="portfolio/impulsi-interlagos.html">
+          <span class="placa__render" style="background-image:url('src/impulsi/card-impulsi.jpg')"></span>
+          <div class="placa__painel">
+            <p class="placa__faixa">Aqui a Térri apresentou a Impulsi a Rio Verde</p>
+            <h3 class="placa__nome">Impulsi Interlagos</h3>
+            <p class="placa__linha"><em>local</em>Rio Verde, GO</p>
+            <p class="placa__linha"><em>escopo</em>Naming, identidade verbal e visual</p>
+            <p class="placa__linha"><em>marca-mãe</em>Impulsi, powered by Housi</p>
+            <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="placa" href="portfolio/villa-laguna.html">
+          <span class="placa__render placa__render--lotes"><span>147 lotes residenciais</span></span>
+          <div class="placa__painel">
+            <p class="placa__faixa">Aqui a Térri desenhou a marca do loteamento</p>
+            <h3 class="placa__nome">Villa Laguna</h3>
+            <p class="placa__linha"><em>local</em>Lajinha, MG</p>
+            <p class="placa__linha"><em>escopo</em>Diagnóstico, estratégia e identidade</p>
+            <p class="placa__linha"><em>conceito</em>“Um lugar à sua altura”</p>
+            <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="placa" href="portfolio/alto-da-serra.html">
+          <span class="placa__render placa__render--serra"><span>72 unidades em campanha</span></span>
+          <div class="placa__painel">
+            <p class="placa__faixa">Aqui a Térri conduziu o lançamento</p>
+            <h3 class="placa__nome">Residencial Alto da Serra</h3>
+            <p class="placa__linha"><em>praça</em>Região metropolitana de BH</p>
+            <p class="placa__linha"><em>canais</em>Meta Ads, Google Ads e landing</p>
+            <p class="placa__linha"><em>período</em>60 dias de campanha</p>
+            <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Clientes: tapume -->
+    <section class="tapume" id="parceiros">
+      <h2 class="tapume__titulo">Quem já construiu com a Térri</h2>
+      <ul class="tapume__marcas">
+        <li><img src="img/clientes/actual-lancamentos.png" alt="Actual Lançamentos Imobiliários" loading="lazy"></li>
+        <li><img src="img/clientes/10.png" alt="Housi" loading="lazy"></li>
+        <li><img src="img/clientes/14.png" alt="Salles Empreendimentos" loading="lazy"></li>
+        <li><img src="img/clientes/4.png" alt="Direcional" loading="lazy"></li>
+        <li><img src="img/clientes/11.png" alt="Grupo Landaeta" loading="lazy"></li>
+        <li><img src="img/clientes/5.png" alt="Emccamp Residencial" loading="lazy"></li>
+        <li><img src="img/clientes/12.png" alt="TOP Construtora e Incorporadora" loading="lazy"></li>
+        <li style="--esc:.75"><img src="img/clientes/9.png" alt="Grupo Rei" loading="lazy"></li>
+        <li style="--esc:.75"><img src="img/clientes/15.png" alt="P&amp;A Construtora e Incorporadora" loading="lazy"></li>
+        <li><img src="img/clientes/3.png" alt="Parcelar" loading="lazy"></li>
+        <li><img src="img/clientes/8.png" alt="Lotenet" loading="lazy"></li>
+        <li style="--esc:1.15"><img src="img/clientes/7.png" alt="Rainha do Lote" loading="lazy"></li>
+        <li><img src="img/clientes/6.png" alt="Jornada do Loteamento" loading="lazy"></li>
+        <li style="--esc:1.15"><img src="img/clientes/governo-go.png" alt="Governo do Estado de Goiás" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <!-- Contato: ficha de visita -->
+    <section class="contato" id="contato">
+      <div class="contato__chamada">
+        <p class="rotulo">plantão de vendas</p>
+        <h2 class="titulo">Tem um terreno ou um lançamento na agenda?</h2>
+        <p>Atendemos construtoras, incorporadoras e loteadoras em todo o Brasil. Preencha a ficha e a conversa continua no WhatsApp.</p>
+        <ul class="contato__canais">
+          <li><a href="mailto:contato@terri.com.br">contato@terri.com.br</a></li>
+          <li><a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener">@terriestudio</a></li>
         </ul>
       </div>
-    </div>
-  </section>
+      <figure class="arte arte--plantao" data-acender><img src="img/plantao.jpg" alt="Maquete de plantão de vendas em vidro, aceso por dentro, com palmeiras sobre o terreno em curvas de nível" width="1672" height="941" loading="lazy"></figure>
 
-  <!-- About -->
-  <section class="about" id="sobre">
-    <div class="container about__inner">
-      <div class="about__intro reveal-up">
-        <p class="section-tag">Sobre nós</p>
-        <h2 class="section-title about__title">Não somos uma <em>agência comum</em></h2>
-        <p class="about__lead">O Térri é um estúdio focado no mercado imobiliário. A gente entende o produto, a cidade e as pessoas para construir marcas com clareza e direção.</p>
-      </div>
-      <div class="about__video reveal-up" aria-hidden="true">
-        <div class="about__video-placeholder">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5">
-            <polygon points="6 3 20 12 6 21 6 3"/>
-          </svg>
-          <span class="about__video-label">Vídeo em breve</span>
-        </div>
-      </div>
-      <div class="about__body reveal-up">
-        <p>Nosso trabalho começa na estratégia e orienta identidade, narrativa e conteúdo, sempre com foco em posicionamento e percepção de valor.</p>
-        <p>Atuamos de forma próxima em cada projeto, ajudando empreendimentos e marcas a se destacarem no mercado e se conectarem com quem realmente importa.</p>
-        <p class="about__signature">Somos parceiros estratégicos de construtores, incorporadores e loteadores.</p>
-      </div>
-    </div>
-  </section>
+      <form class="ficha-visita" id="ficha" novalidate aria-labelledby="fichaTitulo">
+        <header class="ficha-visita__cabeca">
+          <h3 class="ficha-visita__titulo" id="fichaTitulo">Ficha de visita</h3>
+          <dl class="ficha-visita__dados"><div><dt>nº</dt><dd id="fichaNumero">0001</dd></div><div><dt>data</dt><dd id="fichaData">hoje</dd></div></dl>
+        </header>
 
-  <!-- Services -->
-  <section class="services" id="servicos">
-    <div class="container">
-      <div class="services__header">
-        <p class="section-tag reveal-up">Serviços</p>
-        <h2 class="section-title reveal-up">Tudo que seu lançamento precisa para <em>vender</em> rápido</h2>
-      </div>
-      <div class="services__grid">
-        <article class="service-card reveal-up">
-          <div class="service-card__number" aria-hidden="true">01</div>
-          <div class="service-card__icon" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-          </div>
-          <h3 class="service-card__title">Tráfego Pago Imobiliário</h3>
-          <p class="service-card__desc">Campanhas no Google e Meta Ads focadas em gerar leads qualificados para lançamentos. Pessoas prontas para agendar visita ao decorado.</p>
-          <ul class="service-card__list">
-            <li>Google Ads para empreendimentos</li>
-            <li>Meta Ads (Instagram e Facebook)</li>
-            <li>Remarketing para leads quentes</li>
-          </ul>
-        </article>
-        <article class="service-card reveal-up">
-          <div class="service-card__number" aria-hidden="true">02</div>
-          <div class="service-card__icon" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
-          </div>
-          <h3 class="service-card__title">Redes Sociais Imobiliárias</h3>
-          <p class="service-card__desc">Conteúdo que gera desejo e urgência. Renders, tours virtuais, bastidores de obra e stories que transformam seguidores em compradores.</p>
-          <ul class="service-card__list">
-            <li>Gestão de Instagram e Facebook</li>
-            <li>Conteúdo de lançamentos</li>
-            <li>Reels e vídeos de empreendimentos</li>
-          </ul>
-        </article>
-        <article class="service-card reveal-up">
-          <div class="service-card__number" aria-hidden="true">03</div>
-          <div class="service-card__icon" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
-          </div>
-          <h3 class="service-card__title">Landing Pages de Lançamento</h3>
-          <p class="service-card__desc">Páginas de captura de alta conversão para cada empreendimento, com renders, plantas, diferenciais e formulário integrado ao CRM.</p>
-          <ul class="service-card__list">
-            <li>Landing pages de empreendimentos</li>
-            <li>Tour virtual e galeria de renders</li>
-            <li>Integração com CRM imobiliário</li>
-          </ul>
-        </article>
-        <article class="service-card reveal-up">
-          <div class="service-card__number" aria-hidden="true">04</div>
-          <div class="service-card__icon" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
-          </div>
-          <h3 class="service-card__title">Branding de Empreendimentos</h3>
-          <p class="service-card__desc">Identidade visual e naming para lançamentos que se destacam. Do conceito criativo ao material de stand e plantão de vendas.</p>
-          <ul class="service-card__list">
-            <li>Naming e identidade do empreendimento</li>
-            <li>Material de stand e plantão</li>
-            <li>Apresentação para investidores</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Process / Pillars -->
-  <section class="process" id="processo">
-    <div class="container">
-      <div class="process__header">
-        <p class="section-tag reveal-up">Como trabalhamos</p>
-        <h2 class="section-title reveal-up">Três pilares que sustentam <em>nosso processo</em></h2>
-      </div>
-      <div class="process__timeline">
-        <article class="process__step reveal-up">
-          <div class="process__step-number" aria-hidden="true">01</div>
-          <div class="process__step-content">
-            <h3 class="process__step-title">Dominar território através do branding</h3>
-            <p>Compreendemos profundamente o produto e o lugar onde ele será lançado, envolvendo o entendimento da cidade, da cultura local e do comportamento das pessoas para construir uma narrativa coerente. Toda entrega nasce de uma mesma pergunta essencial: o que isso constrói na marca?</p>
-          </div>
-        </article>
-        <article class="process__step reveal-up">
-          <div class="process__step-number" aria-hidden="true">02</div>
-          <div class="process__step-content">
-            <h3 class="process__step-title">Caminhar junto com você</h3>
-            <p>Rejeitamos a postura de agências que apenas recebem um briefing e executam peças isoladas. Nosso estúdio participa de todo o processo do lançamento imobiliário ao lado do cliente, garantindo proximidade, troca e presença real em todas as decisões de projeto através de uma agenda seletiva.</p>
-          </div>
-        </article>
-        <article class="process__step reveal-up">
-          <div class="process__step-number" aria-hidden="true">03</div>
-          <div class="process__step-content">
-            <h3 class="process__step-title">O sentir como acelerador de vendas</h3>
-            <p>Consideramos que a decisão de compra, seja para morar ou investir, também passa pelo campo sensorial e emocional. Por isso, criamos experiências estratégicas que despertam percepção, interesse e conexão real com o produto.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfolio -->
-  <section class="portfolio" id="portfolio">
-    <div class="container">
-      <div class="portfolio__header">
-        <p class="section-tag reveal-up">Portfólio</p>
-        <h2 class="section-title reveal-up">Nossos <em>projetos</em></h2>
-        <p class="portfolio__subtitle reveal-up">Projetos que ganharam forma no território.</p>
-      </div>
-      <div class="portfolio__grid">
-        <a href="portfolio/rarus-by-salles.html" class="portfolio__item reveal-up">
-          <div class="portfolio__item-media" style="background-image:url('src/rarus/card-rarus.jpg')"></div>
-          <div class="portfolio__item-meta">
-            <h3 class="portfolio__item-title">Rarus by Salles</h3>
-            <span class="portfolio__item-tag">Branding</span>
-          </div>
-        </a>
-        <a href="portfolio/impulsi-interlagos.html" class="portfolio__item reveal-up">
-          <div class="portfolio__item-media" style="background-image:url('src/impulsi/card-impulsi.jpg')"></div>
-          <div class="portfolio__item-meta">
-            <h3 class="portfolio__item-title">Impulsi Interlagos</h3>
-            <span class="portfolio__item-tag">Branding</span>
-          </div>
-        </a>
-        <a href="portfolio/villa-laguna.html" class="portfolio__item reveal-up">
-          <div class="portfolio__item-media portfolio__item-bg--5">
-            <svg class="portfolio__item-deco" viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M20 120 Q60 90 100 120 T180 120" stroke="currentColor" stroke-width="0.5" opacity="0.15"/><path d="M20 140 Q60 110 100 140 T180 140" stroke="currentColor" stroke-width="0.5" opacity="0.1"/><circle cx="150" cy="55" r="18" stroke="currentColor" stroke-width="0.5" opacity="0.1"/></svg>
-          </div>
-          <div class="portfolio__item-meta">
-            <h3 class="portfolio__item-title">Villa Laguna</h3>
-            <span class="portfolio__item-tag">Branding</span>
-          </div>
-        </a>
-        <a href="portfolio/alto-da-serra.html" class="portfolio__item reveal-up">
-          <div class="portfolio__item-media portfolio__item-bg--1">
-            <svg class="portfolio__item-deco" viewBox="0 0 200 200" fill="none" aria-hidden="true"><rect x="20" y="20" width="160" height="100" rx="8" stroke="currentColor" stroke-width="0.5" opacity="0.15"/><rect x="20" y="135" width="100" height="8" rx="2" stroke="currentColor" stroke-width="0.5" opacity="0.08"/><circle cx="150" cy="155" r="20" stroke="currentColor" stroke-width="0.5" opacity="0.1"/></svg>
-          </div>
-          <div class="portfolio__item-meta">
-            <h3 class="portfolio__item-title">Alto da Serra</h3>
-            <span class="portfolio__item-tag">Lançamento</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Partners / Social Proof -->
-  <section class="partners" id="parceiros">
-    <div class="container">
-      <div class="partners__header">
-        <p class="section-tag reveal-up">Nossos clientes</p>
-      </div>
-    </div>
-    <div class="partners__marquee" aria-label="Parceiros e clientes">
-      <div class="partners__track">
-        <div class="partners__logo"><img src="src/parceiros/actual-lancamentos.png" alt="Actual Lançamentos Imobiliários" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/3.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/4.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/5.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/6.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/7.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/8.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/9.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/10.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/11.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/12.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/14.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/15.png" alt="Parceiro Térri" loading="lazy"></div>
-        <div class="partners__logo"><img src="src/parceiros/governo-go.png" alt="Governo do Estado de Goiás" loading="lazy"></div>
-        <!-- Duplicate for seamless loop -->
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/actual-lancamentos.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/3.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/4.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/5.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/6.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/7.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/8.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/9.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/10.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/11.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/12.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/14.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/15.png" alt="" loading="lazy"></div>
-        <div class="partners__logo" aria-hidden="true"><img src="src/parceiros/governo-go.png" alt="" loading="lazy"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="contact" id="contato">
-    <div class="container contact__inner">
-      <div class="contact__info reveal-left">
-        <p class="section-tag">Contato</p>
-        <h2 class="section-title">Vamos acelerar seu próximo <em>lançamento?</em></h2>
-        <p>Preencha o formulário ao lado ou entre em contato diretamente. Atendemos incorporadoras, construtoras e imobiliárias em todo o Brasil.</p>
-        <div class="contact__channels">
-          <a href="mailto:contato@terri.com.br" class="contact__channel">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
-            <span>contato@terri.com.br</span>
-          </a>
-          <a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener" class="contact__channel">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-            <span>@terriestudio</span>
-          </a>
-        </div>
-      </div>
-      <div class="contact__form-wrapper reveal-right">
-        <form class="contact__form" id="contactForm" novalidate>
-          <div class="form-group">
-            <label for="name">Nome <span class="required" aria-label="obrigatório">*</span></label>
-            <input type="text" id="name" name="name" placeholder="Seu nome completo" required autocomplete="name">
-          </div>
-          <div class="form-group">
-            <label for="email">E-mail <span class="required" aria-label="obrigatório">*</span></label>
-            <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email">
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="phone">WhatsApp</label>
-              <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" autocomplete="tel">
+        <fieldset class="bloco">
+          <legend class="bloco__titulo"><span>1</span>Quem visita</legend>
+          <div class="grade">
+            <div class="caixa caixa--larga">
+              <label for="fNome">Nome <abbr title="obrigatório">*</abbr></label>
+              <input id="fNome" name="nome" required autocomplete="name" aria-describedby="erroNome">
+              <p class="caixa__erro" id="erroNome"></p>
             </div>
-            <div class="form-group">
-              <label for="service">Serviço</label>
-              <select id="service" name="service">
-                <option value="">Selecione</option>
-                <option value="trafego">Tráfego Pago</option>
-                <option value="social">Redes Sociais</option>
-                <option value="landing">Landing Page de Lançamento</option>
-                <option value="branding">Branding de Empreendimento</option>
-                <option value="completo">Campanha Completa</option>
-                <option value="outro">Outro</option>
-              </select>
+            <div class="caixa">
+              <label for="fEmpresa">Empresa</label>
+              <input id="fEmpresa" name="empresa" autocomplete="organization">
+            </div>
+            <div class="caixa">
+              <label for="fWhats">WhatsApp com DDD <abbr title="obrigatório">*</abbr></label>
+              <input id="fWhats" name="whats" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(31) 99999-0000" maxlength="16" aria-describedby="erroWhats">
+              <p class="caixa__erro" id="erroWhats"></p>
             </div>
           </div>
-          <div class="form-group">
-            <label for="message">Mensagem</label>
-            <textarea id="message" name="message" rows="4" placeholder="Conte-nos sobre seu projeto..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full">Enviar mensagem <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
-        </form>
-      </div>
-    </div>
-  </section>
+        </fieldset>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <img src="src/logo.png" alt="Térri" class="footer__logo js-logo-img">
-          <span class="footer__logo-text" style="display:none">Térri</span>
-          <p class="footer__desc">Marketing especializado em lançamentos imobiliários.</p>
+        <fieldset class="bloco">
+          <legend class="bloco__titulo"><span>2</span>O empreendimento</legend>
+          <div class="grade">
+            <div class="caixa caixa--larga">
+              <label for="fCidade">Cidade</label>
+              <input id="fCidade" name="cidade" autocomplete="address-level2" placeholder="Onde fica o terreno ou o lançamento">
+            </div>
+            <fieldset class="caixa caixa--larga">
+              <legend>O que você precisa <small>marque quantos quiser</small></legend>
+              <div class="opcoes">
+              <label class="opcao"><input type="checkbox" name="interesse" value="Branding"><span class="opcao__caixa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>Branding</label>
+              <label class="opcao"><input type="checkbox" name="interesse" value="Tráfego pago"><span class="opcao__caixa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>Tráfego pago</label>
+              <label class="opcao"><input type="checkbox" name="interesse" value="Redes sociais"><span class="opcao__caixa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>Redes sociais</label>
+              <label class="opcao"><input type="checkbox" name="interesse" value="Landing page"><span class="opcao__caixa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>Landing page</label>
+              <label class="opcao"><input type="checkbox" name="interesse" value="Lançamento completo"><span class="opcao__caixa"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5l10 -10"/></svg></span>Lançamento completo</label>
+              </div>
+            </fieldset>
+            <div class="caixa caixa--larga">
+              <label for="fMsg">Conte um pouco</label>
+              <textarea id="fMsg" name="msg" rows="3" placeholder="Tipologia, número de unidades, prazo do lançamento..."></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <button class="botao botao--ficha" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>Enviar e continuar no WhatsApp</button>
+        <p class="ficha-visita__nota">A mensagem abre pronta no WhatsApp da Térri. Seus dados servem só para esta conversa.</p>
+
+        <div class="ficha-visita__enviada" id="fichaEnviada" role="status" tabindex="-1" hidden>
+          <p class="carimbo-enviado">Ficha enviada</p>
+          <p>Abrimos o WhatsApp com a sua mensagem pronta. <a id="fichaLink" href="https://wa.me/5531992520403" target="_blank" rel="noopener">Se ele não abriu, toque aqui.</a></p>
+          <button type="button" class="botao botao--linha-escura" id="fichaNova">Preencher outra ficha</button>
         </div>
-        <div class="footer__links">
-          <div class="footer__col">
-            <h4>Navegação</h4>
-            <ul>
-              <li><a href="#sobre">Sobre</a></li>
-              <li><a href="#servicos">Serviços</a></li>
-              <li><a href="#portfolio">Portfólio</a></li>
-              <li><a href="#contato">Contato</a></li>
-            </ul>
-          </div>
-          <div class="footer__col">
-            <h4>Serviços</h4>
-            <ul>
-              <li><a href="#servicos">Tráfego Pago</a></li>
-              <li><a href="#servicos">Redes Sociais</a></li>
-              <li><a href="#servicos">Landing Pages</a></li>
-              <li><a href="#servicos">Branding</a></li>
-            </ul>
-          </div>
-          <div class="footer__col">
-            <h4>Redes Sociais</h4>
-            <ul>
-              <li><a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener">Instagram</a></li>
-              <li><a href="https://linkedin.com/company/terri" target="_blank" rel="noopener">LinkedIn</a></li>
-              <li><a href="https://youtube.com/@terri" target="_blank" rel="noopener">YouTube</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>&copy; 2026 Térri. Todos os direitos reservados.</p>
-      </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Rodapé: carimbo de prancha -->
+  <footer class="rodape">
+    <svg class="rodape__curvas" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="curvasRodape"></g></svg>
+    <p class="rodape__mote">Toda venda começa no território.</p>
+    <div class="rodape__carimbo">
+      <div class="rodape__marca"><img src="src/logo.png" alt="Térri" width="1244" height="333" loading="lazy"></div>
+      <div><span>projeto</span>Térri, estúdio de marketing imobiliário</div>
+      <div><span>contato</span><a href="mailto:contato@terri.com.br">contato@terri.com.br</a></div>
+      <div><span>redes</span><a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><span>folha</span>01/01 · 2026</div>
     </div>
-    <div class="noise" aria-hidden="true"></div>
   </footer>
 
-  <!-- WhatsApp Float -->
-  <a href="https://wa.me/5531992520403" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <a href="https://wa.me/5531992520403" target="_blank" rel="noopener" class="whats" id="whats" aria-label="Conversar com a Térri no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>
   </a>
 
-  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

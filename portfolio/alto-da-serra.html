@@ -1,75 +1,47 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <title>Residencial Alto da Serra — Térri</title>
+  <title>Residencial Alto da Serra | Térri</title>
   <meta name="description" content="Case de lançamento imobiliário: como a Térri ajudou o Residencial Alto da Serra a vender 85% das unidades em apenas 60 dias com estratégia de tráfego pago.">
+  <meta name="theme-color" content="#141210">
+  <meta property="og:title" content="Residencial Alto da Serra | Térri">
+  <meta property="og:description" content="Case de lançamento imobiliário: como a Térri ajudou o Residencial Alto da Serra a vender 85% das unidades em apenas 60 dias com estratégia de tráfego pago.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://preview-terri.brenomproti.workers.dev/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/portfolio-v2.css">
-  <script>
-    (function() {
-      var t = localStorage.getItem('terri-theme');
-      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-    })();
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/case.css">
 </head>
-<body>
-  <!-- Header -->
-  <header class="header header--scrolled" id="header">
-    <div class="container header__inner">
-      <a href="../index.html" class="header__logo">
-        <img src="../src/logo.png" alt="Térri" class="header__logo-img js-logo-img">
-        <span class="header__logo-text" style="display:none">Térri</span>
-      </a>
-      <nav class="header__nav" id="nav" aria-label="Navegação">
-        <ul class="header__nav-list">
-          <li><a href="../index.html#sobre" class="header__nav-link">Sobre</a></li>
-          <li><a href="../index.html#servicos" class="header__nav-link">Serviços</a></li>
-          <li><a href="../index.html#portfolio" class="header__nav-link">Portfólio</a></li>
-          <li><a href="../index.html#parceiros" class="header__nav-link">Clientes</a></li>
-          <li><a href="../index.html#contato" class="header__nav-link header__nav-link--cta">Fale conosco</a></li>
-        </ul>
-      </nav>
-      <div class="header__actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" type="button">
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-        </button>
-        <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" type="button">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
+<body class="case">
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <a href="../index.html" class="topo__marca" aria-label="Térri, início"><img src="../src/logo.png" alt="Térri" width="1244" height="333"></a>
+    <button class="topo__menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav class="topo__nav" id="nav" aria-label="Navegação principal">
+      <a href="../index.html#sobre">Estúdio</a>
+      <a href="../index.html#servicos">Serviços</a>
+      <a href="../index.html#processo">Processo</a>
+      <a href="../index.html#portfolio">Projetos</a>
+      <a href="../index.html#parceiros">Clientes</a>
+      <a href="../index.html#contato" class="topo__cta">Fale com a Térri</a>
+    </nav>
   </header>
 
-  <!-- Mobile nav overlay -->
-  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-    <nav aria-label="Navegação mobile">
-      <ul class="mobile-nav__list">
-        <li><a href="../index.html#sobre" class="mobile-nav__link">Sobre</a></li>
-        <li><a href="../index.html#servicos" class="mobile-nav__link">Serviços</a></li>
-        <li><a href="../index.html#portfolio" class="mobile-nav__link">Portfólio</a></li>
-        <li><a href="../index.html#parceiros" class="mobile-nav__link">Clientes</a></li>
-        <li><a href="../index.html#contato" class="mobile-nav__link mobile-nav__link--cta">Fale conosco</a></li>
-      </ul>
-    </nav>
-  </div>
-
-  <main>
+  <main id="conteudo">
     <!-- Hero -->
     <div class="container">
       <div class="case-hero">
         <a href="../index.html#portfolio" class="case-back">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M5 12l6 6"/><path d="M5 12l6 -6"/></svg>
           Voltar ao portfólio
         </a>
         <div class="case-hero__meta">
@@ -83,17 +55,15 @@
 
     <!-- Cover -->
     <div class="container case-cover">
-      <div class="case-media case-cover__img reveal">
-        <div class="case-media__ph">
-          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-          <span>Imagem de capa do projeto</span>
+      <div class="case-media case-cover__img">
+        <div class="case-media__ph"><span>Imagem de capa do projeto</span>
         </div>
       </div>
     </div>
 
     <!-- Method strip -->
     <div class="container case-method">
-      <div class="case-method__panel reveal">
+      <div class="case-method__panel">
         <div class="case-method__bar">
           <span class="case-method__project">Projeto · <strong>Residencial Alto da Serra</strong></span>
           <span class="case-method__count">04 etapas</span>
@@ -104,28 +74,28 @@
             <h3 class="case-method__title">Diagnóstico</h3>
             <p class="case-method__text">Análise de mercado, concorrência local e definição do público comprador ideal.</p>
             <div class="case-method__detail" id="etapa-1"><div class="case-method__detail-inner"><p class="case-method__detail-text">Mapeamos a persona compradora, estudamos os lançamentos concorrentes da região e definimos a proposta de valor que diferenciaria o empreendimento na largada.</p></div></div>
-            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-1" aria-label="Ver mais sobre Diagnóstico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-1" aria-label="Ver mais sobre Diagnóstico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></button>
           </div>
           <div class="case-method__item">
             <span class="case-method__num">02</span>
             <h3 class="case-method__title">Estratégia de mídia</h3>
             <p class="case-method__text">Funis no Meta e Google Ads segmentados por renda, interesse e geolocalização.</p>
             <div class="case-method__detail" id="etapa-2"><div class="case-method__detail-inner"><p class="case-method__detail-text">Estruturamos funis de topo, meio e fundo com públicos de interesse, lookalikes e remarketing, distribuindo o orçamento de mídia por etapa do funil.</p></div></div>
-            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-2" aria-label="Ver mais sobre Estratégia de mídia"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-2" aria-label="Ver mais sobre Estratégia de mídia"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></button>
           </div>
           <div class="case-method__item">
             <span class="case-method__num">03</span>
             <h3 class="case-method__title">Aquecimento</h3>
             <p class="case-method__text">Campanha de pré-lançamento criando expectativa e fila de interessados cadastrados.</p>
             <div class="case-method__detail" id="etapa-3"><div class="case-method__detail-inner"><p class="case-method__detail-text">Conteúdos sobre a região, as plantas e as condições de pagamento geraram expectativa e formaram uma fila de interessados cadastrados antes do evento.</p></div></div>
-            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-3" aria-label="Ver mais sobre Aquecimento"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-3" aria-label="Ver mais sobre Aquecimento"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></button>
           </div>
           <div class="case-method__item">
             <span class="case-method__num">04</span>
             <h3 class="case-method__title">Otimização</h3>
             <p class="case-method__text">Ajustes diários de criativos e segmentação para reduzir o custo por lead.</p>
             <div class="case-method__detail" id="etapa-4"><div class="case-method__detail-inner"><p class="case-method__detail-text">Acompanhamento diário de CPL, CTR e qualidade dos leads, com testes de criativos e refinamento de segmentação para baixar o custo por lead ao longo da campanha.</p></div></div>
-            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-4" aria-label="Ver mais sobre Otimização"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <button class="case-method__plus" type="button" aria-expanded="false" aria-controls="etapa-4" aria-label="Ver mais sobre Otimização"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></button>
           </div>
         </div>
       </div>
@@ -133,19 +103,19 @@
 
     <!-- Intro -->
     <div class="container case-block">
-      <div class="case-intro reveal">
+      <div class="case-intro">
         <p class="case-eyebrow">O projeto</p>
         <h2 class="case-intro__kicker">Um lançamento digital que <em>antecipa a demanda</em></h2>
-        <p class="case-intro__text">A Térri assumiu o lançamento de ponta a ponta — do aquecimento nas redes à otimização diária do tráfego pago — para gerar demanda real antes mesmo do evento presencial e vender a maior parte das unidades em tempo recorde.</p>
+        <p class="case-intro__text">A Térri assumiu o lançamento de ponta a ponta, do aquecimento nas redes à otimização diária do tráfego pago, para gerar demanda real antes mesmo do evento presencial e vender a maior parte das unidades em tempo recorde.</p>
       </div>
     </div>
 
     <!-- Narrative -->
     <div class="container case-block">
       <div class="case-story">
-        <div class="case-story__row reveal">
+        <div class="case-story__row">
           <div class="case-media case-story__media">
-            <div class="case-media__ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>O desafio</span></div>
+            <div class="case-media__ph"><span>O desafio</span></div>
           </div>
           <div class="case-card case-story__card">
             <span class="case-story__step"><span class="case-story__step-num">01</span><span class="case-story__label">O desafio</span></span>
@@ -154,9 +124,9 @@
           </div>
         </div>
 
-        <div class="case-story__row case-story__row--flip reveal">
+        <div class="case-story__row case-story__row--flip">
           <div class="case-media case-story__media">
-            <div class="case-media__ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>A estratégia</span></div>
+            <div class="case-media__ph"><span>A estratégia</span></div>
           </div>
           <div class="case-card case-story__card">
             <span class="case-story__step"><span class="case-story__step-num">02</span><span class="case-story__label">A estratégia</span></span>
@@ -165,14 +135,14 @@
           </div>
         </div>
 
-        <div class="case-story__row reveal">
+        <div class="case-story__row">
           <div class="case-media case-story__media">
-            <div class="case-media__ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>O resultado</span></div>
+            <div class="case-media__ph"><span>O resultado</span></div>
           </div>
           <div class="case-card case-story__card">
             <span class="case-story__step"><span class="case-story__step-num">03</span><span class="case-story__label">O resultado</span></span>
             <h3 class="case-story__title">200 cadastros antes do lançamento</h3>
-            <p class="case-story__text">No dia do lançamento, a fila de interessados já tinha mais de 200 pessoas cadastradas. Em 60 dias de campanha ativa, 61 das 72 unidades foram vendidas, com um custo por lead médio de R$22 — bem abaixo da média do setor, que gira em torno de R$45 para empreendimentos de porte similar.</p>
+            <p class="case-story__text">No dia do lançamento, a fila de interessados já tinha mais de 200 pessoas cadastradas. Em 60 dias de campanha ativa, 61 das 72 unidades foram vendidas, com um custo por lead médio de R$22, bem abaixo da média do setor, que gira em torno de R$45 para empreendimentos de porte similar.</p>
           </div>
         </div>
       </div>
@@ -180,7 +150,7 @@
 
     <!-- Metrics -->
     <div class="container case-block--tight">
-      <div class="case-metrics__panel reveal">
+      <div class="case-metrics__panel">
         <div class="case-metrics__item">
           <div class="case-metrics__num">85%</div>
           <div class="case-metrics__label">Unidades vendidas</div>
@@ -203,13 +173,13 @@
     <!-- Spec (image + technical card) -->
     <div class="container case-block">
       <div class="case-spec">
-        <div class="case-media case-spec__media reveal">
-          <div class="case-media__ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Bastidores da campanha</span></div>
+        <div class="case-media case-spec__media">
+          <div class="case-media__ph"><span>Bastidores da campanha</span></div>
         </div>
-        <div class="case-card case-spec__card reveal">
+        <div class="case-card case-spec__card">
           <h2 class="case-spec__title">Ficha técnica</h2>
           <div class="case-spec__row"><span class="case-spec__key">Cliente</span><span class="case-spec__val">Incorporadora regional</span></div>
-          <div class="case-spec__row"><span class="case-spec__key">Segmento</span><span class="case-spec__val">Lançamento — médio padrão</span></div>
+          <div class="case-spec__row"><span class="case-spec__key">Segmento</span><span class="case-spec__val">Lançamento, médio padrão</span></div>
           <div class="case-spec__row"><span class="case-spec__key">Praça</span><span class="case-spec__val">Região metropolitana de BH</span></div>
           <div class="case-spec__row"><span class="case-spec__key">Período</span><span class="case-spec__val">60 dias de campanha</span></div>
           <div class="case-spec__row"><span class="case-spec__key">Inventário</span><span class="case-spec__val">72 unidades</span></div>
@@ -220,29 +190,29 @@
 
     <!-- Gallery -->
     <div class="container case-block">
-      <div class="case-gallery__head reveal">
+      <div class="case-gallery__head">
         <p class="case-eyebrow">Enxoval do projeto</p>
         <h2 class="case-gallery__title">Peças e materiais</h2>
       </div>
       <div class="case-gallery__grid">
-        <figure class="case-gallery__figure case-gallery__figure--wide reveal">
-          <div class="case-media case-gallery__media"><div class="case-media__ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <figure class="case-gallery__figure case-gallery__figure--wide">
+          <div class="case-media case-gallery__media"></div>
           <figcaption class="case-gallery__caption">Identidade visual da campanha</figcaption>
         </figure>
-        <figure class="case-gallery__figure reveal">
-          <div class="case-media case-gallery__media"><div class="case-media__ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <figure class="case-gallery__figure">
+          <div class="case-media case-gallery__media"></div>
           <figcaption class="case-gallery__caption">Criativos para Meta Ads</figcaption>
         </figure>
-        <figure class="case-gallery__figure reveal">
-          <div class="case-media case-gallery__media"><div class="case-media__ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <figure class="case-gallery__figure">
+          <div class="case-media case-gallery__media"></div>
           <figcaption class="case-gallery__caption">Landing page de captação</figcaption>
         </figure>
-        <figure class="case-gallery__figure reveal">
-          <div class="case-media case-gallery__media"><div class="case-media__ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <figure class="case-gallery__figure">
+          <div class="case-media case-gallery__media"></div>
           <figcaption class="case-gallery__caption">Conteúdo para redes sociais</figcaption>
         </figure>
-        <figure class="case-gallery__figure reveal">
-          <div class="case-media case-gallery__media"><div class="case-media__ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <figure class="case-gallery__figure">
+          <div class="case-media case-gallery__media"></div>
           <figcaption class="case-gallery__caption">Dashboard de performance</figcaption>
         </figure>
       </div>
@@ -250,7 +220,7 @@
 
     <!-- Summary -->
     <div class="container case-block">
-      <div class="case-card case-summary reveal">
+      <div class="case-card case-summary">
         <div class="case-summary__col">
           <p class="case-summary__col-title">Etapas do projeto</p>
           <div class="case-steps">
@@ -277,36 +247,36 @@
 
     <!-- CTA -->
     <div class="container">
-      <section class="case-cta reveal">
+      <section class="case-cta">
         <h2 class="case-cta__title">Quer resultados assim para seu lançamento?</h2>
         <p class="case-cta__text">Fale com a Térri e descubra como podemos impulsionar suas vendas.</p>
-        <a href="../index.html#contato" class="btn btn--primary btn--lg">Começar um projeto <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#contato" class="botao">Fale com a Térri <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></a>
       </section>
     </div>
 
     <!-- More projects -->
     <div class="container case-block case-more">
-      <div class="case-more__head reveal">
+      <div class="case-more__head">
         <h2 class="case-more__title">Mais projetos</h2>
-        <a href="../index.html#portfolio" class="case-more__all">Ver todos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="../index.html#portfolio" class="case-more__all">Ver todos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></a>
       </div>
       <div class="case-more__grid">
-        <a href="rarus-by-salles.html" class="case-more__card reveal">
+        <a href="rarus-by-salles.html" class="case-more__card">
           <div class="case-media case-more__media"><img src="../src/rarus/card-rarus.jpg" alt="Case Rarus by Salles" loading="lazy" width="600" height="800"></div>
           <div>
             <span class="case-more__tag">Branding</span>
             <h3 class="case-more__name">Rarus by Salles</h3>
           </div>
         </a>
-        <a href="impulsi-interlagos.html" class="case-more__card reveal">
+        <a href="impulsi-interlagos.html" class="case-more__card">
           <div class="case-media case-more__media"><img src="../src/impulsi/card-impulsi.jpg" alt="Case Impulsi Interlagos" loading="lazy" width="600" height="800"></div>
           <div>
             <span class="case-more__tag">Branding</span>
             <h3 class="case-more__name">Impulsi Interlagos</h3>
           </div>
         </a>
-        <a href="villa-laguna.html" class="case-more__card reveal">
-          <div class="case-media case-more__media"><div class="case-media__ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div></div>
+        <a href="villa-laguna.html" class="case-more__card">
+          <div class="case-media case-more__media"></div>
           <div>
             <span class="case-more__tag">Branding</span>
             <h3 class="case-more__name">Villa Laguna</h3>
@@ -319,101 +289,38 @@
     <div class="container">
       <nav class="case-nav" aria-label="Navegar entre projetos">
         <a href="villa-laguna.html" class="case-nav__link case-nav__link--prev">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M5 12l6 6"/><path d="M5 12l6 -6"/></svg>
           Villa Laguna
         </a>
         <a href="rarus-by-salles.html" class="case-nav__link case-nav__link--next">
           Rarus by Salles
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg>
         </a>
       </nav>
     </div>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__bottom">
-        <p>&copy; 2026 Térri. Todos os direitos reservados.</p>
-      </div>
+  <!-- Rodapé: carimbo de prancha -->
+  <footer class="rodape">
+    <svg class="rodape__curvas" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="curvasRodape"></g></svg>
+    <p class="rodape__mote">Toda venda começa no território.</p>
+    <div class="rodape__carimbo">
+      <div class="rodape__marca"><img src="../src/logo.png" alt="Térri" width="1244" height="333" loading="lazy"></div>
+      <div><span>projeto</span>Térri, estúdio de marketing imobiliário</div>
+      <div><span>contato</span><a href="mailto:contato@terri.com.br">contato@terri.com.br</a></div>
+      <div><span>redes</span><a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><span>folha</span>01/01 · 2026</div>
     </div>
   </footer>
 
-  <div class="noise" aria-hidden="true"></div>
+  <a href="https://wa.me/5531992520403" target="_blank" rel="noopener" class="whats" id="whats" aria-label="Conversar com a Térri no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>
+  </a>
 
-  <script>
-    // Theme toggle
-    (function() {
-      const toggle = document.getElementById('themeToggle');
-      const html = document.documentElement;
-      function syncLogo() {
-        const src = html.getAttribute('data-theme') === 'light' ? '../src/logo-preta.png' : '../src/logo.png';
-        document.querySelectorAll('.js-logo-img').forEach(img => img.src = src);
-      }
-      if (toggle) {
-        toggle.addEventListener('click', () => {
-          const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-          html.setAttribute('data-theme', next);
-          localStorage.setItem('terri-theme', next);
-          syncLogo();
-        });
-      }
-      syncLogo();
-    })();
-
-    // Mobile menu
-    (function() {
-      const menuBtn = document.getElementById('menuBtn');
-      const mobileNav = document.getElementById('mobileNav');
-      if (!menuBtn || !mobileNav) return;
-      function close() {
-        menuBtn.classList.remove('active');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        mobileNav.classList.remove('active');
-        mobileNav.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-      menuBtn.addEventListener('click', () => {
-        if (mobileNav.classList.contains('active')) { close(); return; }
-        menuBtn.classList.add('active');
-        menuBtn.setAttribute('aria-expanded', 'true');
-        mobileNav.classList.add('active');
-        mobileNav.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      });
-      mobileNav.querySelectorAll('.mobile-nav__link').forEach(l => l.addEventListener('click', close));
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-    })();
-
-    // Method strip — expandable steps
-    (function() {
-      document.querySelectorAll('.case-method__plus').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item = btn.closest('.case-method__item');
-          const open = item.classList.toggle('is-open');
-          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        });
-      });
-    })();
-
-    // Reveal on scroll
-    (function() {
-      const items = document.querySelectorAll('.reveal');
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduce || !('IntersectionObserver' in window)) {
-        items.forEach(el => el.classList.add('is-visible'));
-        return;
-      }
-      const obs = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            obs.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-      items.forEach(el => obs.observe(el));
-    })();
-  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../js/comum.js"></script>
+  <script src="../js/case.js"></script>
 </body>
 </html>
