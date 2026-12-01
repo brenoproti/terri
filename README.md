@@ -25,29 +25,40 @@ js/home.js            cena do hero, abertura, placas que brotam, formulário
 js/case.js            cronograma expansível e entradas dos cases
 src/                  logos e fotos reais dos cases
 img/                  artes geradas, tapume, og.jpg e logos de clientes aparados (img/clientes/)
+fonts/                fontes servidas pelo próprio site (recorte latino do Google Fonts)
 arte/                 PROMPTS.md e originais das artes
+publicar.sh           monta e sobe a prévia ou a produção
 ```
+
+## SEO e desempenho (01/12/2026)
+- Fontes no próprio site (`fonts/`, `@font-face` no topo de `css/home.css`), com preload das duas principais: sem ida ao Google antes de pintar.
+- Imagens em WebP, com versão `-800.webp` para celular via `srcset`. Os `.jpg` continuam no repositório como originais e para `og:image` (o WhatsApp lê JPG). Imagem nova: gerar `.webp` e `-800.webp` com `magick x.jpg -quality 78 -strip x.webp` e `magick x.jpg -resize 800x -quality 76 -strip x-800.webp`.
+- Links internos sem `.html` (`portfolio/rarus-by-salles`, `../#contato`): o Cloudflare redireciona `.html` com 307, então link e canonical já apontam para a URL final.
+- Cada página tem canonical, `og:url` e JSON-LD (home: Organization + WebSite; cases: CreativeWork). Escritos com a URL da prévia; o `publicar.sh producao` troca pela do domínio.
+- `robots.txt`, `sitemap.xml` e `llms.txt` são gerados pelo `publicar.sh` (não ficam no repositório). Case novo entra sozinho no sitemap e no llms.txt, a partir do `<title>` e da description.
+- Scripts com `defer`; `_headers` com cabeçalhos de segurança e cache (fontes 1 ano, imagens 1 semana, css/js 1 hora).
+
 
 ## Movimento
 GSAP 3.12.5 + ScrollTrigger + Lenis 1.1.13, pela CDN (cdnjs e jsdelivr). Sem eles, ou com `prefers-reduced-motion`, a página fica completa e parada (a cena do hero aparece pronta). Lenis é o único motor de rolagem suave; a cena do hero não suaviza de novo quando ele está ativo.
 
 ## Rodar localmente
 ```bash
-python3 -m http.server 8765
+npx --yes serve@14 -l 8765
 ```
-Abrir http://localhost:8765. Site estático, sem build.
+Abrir http://localhost:8765. Site estático, sem build. Precisa de um servidor que entenda URL sem `.html` (o `serve` entende; o `python3 -m http.server` não abre os cases).
 
 ## Publicar
 **Prévia no ar:** https://preview-terri.brenomproti.workers.dev (Worker próprio no Cloudflare, com `noindex`). Publicado em 30/11/2026 a partir da branch `v2`.
 
-Para republicar, monte a pasta só com o que vai ao ar e suba:
 ```bash
-rm -rf /tmp/dist-terri && mkdir /tmp/dist-terri
-cp -r index.html favicon.ico css js img src portfolio /tmp/dist-terri/
-printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > /tmp/dist-terri/_headers
-npx --yes wrangler@4 deploy --name preview-terri --assets /tmp/dist-terri --compatibility-date 2026-10-01
+./publicar.sh previa                               # preview-terri, com noindex e robots bloqueando
+./publicar.sh producao https://terri.com.br        # domínio final (Worker "terri"; 3º argumento muda o nome)
+SECO=1 ./publicar.sh producao https://terri.com.br # só monta em /tmp/dist-terri, para conferir
 ```
-`arte/`, README e CLAUDE.md ficam fora (originais pesados e documentação). As `og:image` apontam para a URL da prévia: ao ir para o domínio definitivo (provável terri.com.br), trocar em `index.html` e `portfolio/*.html` e tirar o `noindex`.
+Na produção o script troca a URL da prévia pela do domínio em canonical, `og:url`, `og:image` e JSON-LD, liga o `ABRIR_WHATSAPP`, tira o `noindex` e gera robots com sitemap. `arte/`, README e CLAUDE.md ficam fora.
+
+Para ligar o domínio: depois do primeiro `producao`, no painel do Cloudflare, Worker `terri` → Settings → Domains & Routes → Custom domain (o domínio precisa estar na conta Cloudflare do Breno; se estiver com a Térri em outro registrador, trocar os nameservers). Depois, enviar `https://<domínio>/sitemap.xml` no Google Search Console.
 
 ## Artes
 As 5 peças de `arte/PROMPTS.md` foram geradas no ChatGPT (saíram melhores que no Gemini: luz laranja de verdade). O material saiu bege, não branco: peças novas devem seguir esse tom, anexando `img/territorio.jpg` como referência. Originais em `arte/*-orig.png`, tratadas em `img/` (fundo igualado a `#141210` só pelos cantos escuros; o script padrão pintaria o terreno quando ele encosta no canto).
@@ -57,7 +68,7 @@ As 5 peças de `arte/PROMPTS.md` foram geradas no ChatGPT (saíram melhores que 
 - Prévia enviada à Dani com o vídeo (`MENSAGEM-DANI.md`). Ela amou ("achei o site super interativo").
 - A Dani e a Lilian estão revendo os serviços da Térri para 2027; vão usar a prévia como base e mandar ajustes aos poucos.
 - Combinado: subir o site o quanto antes, mesmo incompleto, para começar a contar para busca e SEO, e ir atualizando.
-- Antes de ir para produção: religar `ABRIR_WHATSAPP` em `js/home.js` (desligado para ver a animação da ficha), tirar o `noindex`, trocar as `og:image` pela URL final.
+- Produção pronta no `publicar.sh producao` (01/12/2026). Falta só a Dani dizer onde está o domínio da Térri e quem tem acesso. Na fonte, `ABRIR_WHATSAPP` segue `false` para a prévia mostrar a animação da ficha; o script liga na produção.
 
 ## Pendências
 - Villa Laguna e Alto da Serra não têm nenhuma foto: os cases mostram espaços desenhados no lugar. Pedir material à Térri.

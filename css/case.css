@@ -112,7 +112,7 @@
 /* ---------- tagline pintada no tapume ---------- */
 .case-band {
   border-radius: 28px; padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 5vw, 4rem);
-  background: url('../img/tapume.jpg') center / cover, var(--grafite);
+  background: url('../img/tapume.webp') center / cover, var(--grafite);
   border-top: 6px solid var(--laranja);
 }
 .case-band__kicker { font: 500 .8125rem/1 var(--f-tecnica); color: var(--laranja); margin: 0 0 1rem; }

@@ -15,10 +15,11 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://preview-terri.brenomproti.workers.dev/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://preview-terri.brenomproti.workers.dev/#org","name":"Térri","url":"https://preview-terri.brenomproti.workers.dev/","logo":"https://preview-terri.brenomproti.workers.dev/src/logo.png","image":"https://preview-terri.brenomproti.workers.dev/img/og.jpg","description":"Estúdio de marketing imobiliário. Branding, conteúdo, tráfego e landing pages para construtoras, incorporadoras e loteadoras.","email":"contato@terri.com.br","telephone":"+55 31 99252-0403","areaServed":"BR","knowsLanguage":"pt-BR","sameAs":["https://www.instagram.com/terriestudio/"]},{"@type":"WebSite","@id":"https://preview-terri.brenomproti.workers.dev/#site","url":"https://preview-terri.brenomproti.workers.dev/","name":"Térri","inLanguage":"pt-BR","publisher":{"@id":"https://preview-terri.brenomproti.workers.dev/#org"}}]}</script>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
@@ -102,7 +103,7 @@
         <p class="estudio__lead">A Térri é um estúdio dedicado ao mercado imobiliário. Entendemos o produto, a cidade e as pessoas para construir marcas com clareza e direção.</p>
         <p>Nosso trabalho começa na estratégia e orienta identidade, narrativa e conteúdo. Atuamos de perto em cada projeto, para que o empreendimento fale com quem vai morar ou investir naquele lugar.</p>
       </div>
-      <figure class="arte arte--territorio"><img src="img/territorio.jpg" alt="Maquete de terreno em curvas de nível com um lote demarcado em laranja e um prédio de lajes" width="1672" height="941">
+      <figure class="arte arte--territorio"><img src="img/territorio.webp" srcset="img/territorio-800.webp 800w, img/territorio.webp 1672w" sizes="(max-width: 800px) 100vw, 1672px" alt="Maquete de terreno em curvas de nível com um lote demarcado em laranja e um prédio de lajes" width="1672" height="941" loading="lazy">
         <figcaption>maquete de estudo · terreno, lote e volume</figcaption>
       </figure>
       <dl class="ficha">
@@ -174,7 +175,7 @@
             <h3>Caminhar junto com você</h3>
             <p>Não recebemos um briefing para devolver peças soltas. O estúdio participa de todo o lançamento ao lado do cliente, com proximidade, troca e presença real nas decisões, por meio de uma agenda seletiva.</p>
           </div>
-          <figure class="arte arte--maos"><img src="img/maos-maquete.jpg" alt="Mãos marcando um lote com lápis laranja enquanto ajustam um prédio sobre a maquete do terreno" width="1672" height="941" loading="lazy"></figure>
+          <figure class="arte arte--maos"><img src="img/maos-maquete.webp" srcset="img/maos-maquete-800.webp 800w, img/maos-maquete.webp 1672w" sizes="(max-width: 800px) 100vw, 1672px" alt="Mãos marcando um lote com lápis laranja enquanto ajustam um prédio sobre a maquete do terreno" width="1672" height="941" loading="lazy"></figure>
         </li>
         <li class="artigo artigo--invertido">
           <p class="artigo__num">art. 3º</p>
@@ -182,7 +183,7 @@
             <h3>O sentir como acelerador de vendas</h3>
             <p>A decisão de compra, para morar ou investir, também passa pelo campo sensorial e emocional. Criamos experiências que despertam percepção, interesse e conexão real com o produto.</p>
           </div>
-          <figure class="arte arte--janela" data-acender><img src="img/janela-acesa.jpg" alt="Maquete de prédio à noite com um único apartamento aceso, mostrando sala e mesa de jantar em miniatura" width="1672" height="941" loading="lazy"></figure>
+          <figure class="arte arte--janela" data-acender><img src="img/janela-acesa.webp" srcset="img/janela-acesa-800.webp 800w, img/janela-acesa.webp 1672w" sizes="(max-width: 800px) 100vw, 1672px" alt="Maquete de prédio à noite com um único apartamento aceso, mostrando sala e mesa de jantar em miniatura" width="1672" height="941" loading="lazy"></figure>
         </li>
       </ol>
     </section>
@@ -194,8 +195,8 @@
         <p class="cabeca__folha">4 obras em Goiás e Minas Gerais<br>branding e lançamento</p>
       </header>
       <div class="placas">
-        <a class="placa" href="portfolio/rarus-by-salles.html">
-          <span class="placa__render" style="background-image:url('src/rarus/card-rarus.jpg')"></span>
+        <a class="placa" href="portfolio/rarus-by-salles">
+          <span class="placa__render" style="background-image:url('src/rarus/card-rarus.webp')"></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri deu nome e marca ao Rarus</p>
             <h3 class="placa__nome">Rarus by Salles</h3>
@@ -205,8 +206,8 @@
             <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
           </div>
         </a>
-        <a class="placa" href="portfolio/impulsi-interlagos.html">
-          <span class="placa__render" style="background-image:url('src/impulsi/card-impulsi.jpg')"></span>
+        <a class="placa" href="portfolio/impulsi-interlagos">
+          <span class="placa__render" style="background-image:url('src/impulsi/card-impulsi.webp')"></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri apresentou a Impulsi a Rio Verde</p>
             <h3 class="placa__nome">Impulsi Interlagos</h3>
@@ -216,7 +217,7 @@
             <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
           </div>
         </a>
-        <a class="placa" href="portfolio/villa-laguna.html">
+        <a class="placa" href="portfolio/villa-laguna">
           <span class="placa__render placa__render--lotes"><span>147 lotes residenciais</span></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri desenhou a marca do loteamento</p>
@@ -227,7 +228,7 @@
             <span class="placa__ver">ver o case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></span>
           </div>
         </a>
-        <a class="placa" href="portfolio/alto-da-serra.html">
+        <a class="placa" href="portfolio/alto-da-serra">
           <span class="placa__render placa__render--serra"><span>72 unidades em campanha</span></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri conduziu o lançamento</p>
@@ -273,7 +274,7 @@
           <li><a href="https://www.instagram.com/terriestudio/" target="_blank" rel="noopener">@terriestudio</a></li>
         </ul>
       </div>
-      <figure class="arte arte--plantao" data-acender><img src="img/plantao.jpg" alt="Maquete de plantão de vendas em vidro, aceso por dentro, com palmeiras sobre o terreno em curvas de nível" width="1672" height="941" loading="lazy"></figure>
+      <figure class="arte arte--plantao" data-acender><img src="img/plantao.webp" srcset="img/plantao-800.webp 800w, img/plantao.webp 1672w" sizes="(max-width: 800px) 100vw, 1672px" alt="Maquete de plantão de vendas em vidro, aceso por dentro, com palmeiras sobre o terreno em curvas de nível" width="1672" height="941" loading="lazy"></figure>
 
       <form class="ficha-visita" id="ficha" novalidate aria-labelledby="fichaTitulo">
         <header class="ficha-visita__cabeca">
@@ -355,10 +356,10 @@
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>
   </a>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="js/comum.js"></script>
-  <script src="js/home.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="js/comum.js" defer></script>
+  <script src="js/home.js" defer></script>
 </body>
 </html>
