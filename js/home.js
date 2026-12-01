@@ -107,7 +107,8 @@ function abrirHero() {
   if (!temGsap) return;
   const linha = gsap.timeline({ defaults: { ease: 'expo.out' } });
   linha.from('.topo', { y: -24, opacity: 0, duration: 0.9 }, 0.1)
-    .from('.etapa.ativa .etapa__texto', { y: 18, opacity: 0, duration: 1 }, 0.75)
+    // o texto principal só desliza, sem sumir: fica legível desde o primeiro quadro (e conta como pintado logo)
+    .from('.etapa.ativa .etapa__texto', { y: 18, duration: 1 }, 0.75)
     .from('.etapa.ativa .botao', { y: 14, opacity: 0, duration: 0.9, stagger: 0.08 }, 0.9)
     .from('.regua li', { opacity: 0, duration: 0.8, stagger: 0.06 }, 1.1);
 }

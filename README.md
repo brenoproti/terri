@@ -31,16 +31,19 @@ publicar.sh           monta e sobe a prévia ou a produção
 ```
 
 ## SEO e desempenho (01/12/2026)
-- Fontes no próprio site (`fonts/`, `@font-face` no topo de `css/home.css`), com preload das duas principais: sem ida ao Google antes de pintar.
+- Fontes no próprio site (`fonts/`, `@font-face` no topo de `css/home.css`), com preload das duas principais: sem ida ao Google antes de pintar. O eixo de peso foi cortado ao usado (Bricolage 500 a 700, Geist 400 a 600) com `fontTools.varLib.instancer`; o eixo `opsz` da Bricolage ficou inteiro de propósito (fixar pouparia 30 KB, mas muda o desenho nos textos pequenos).
 - Imagens em WebP, com versão `-800.webp` para celular via `srcset`. Os `.jpg` continuam no repositório como originais e para `og:image` (o WhatsApp lê JPG). Imagem nova: gerar `.webp` e `-800.webp` com `magick x.jpg -quality 78 -strip x.webp` e `magick x.jpg -resize 800x -quality 76 -strip x-800.webp`.
 - Links internos sem `.html` (`portfolio/rarus-by-salles`, `../#contato`): o Cloudflare redireciona `.html` com 307, então link e canonical já apontam para a URL final.
 - Cada página tem canonical, `og:url` e JSON-LD (home: Organization + WebSite; cases: CreativeWork). Escritos com a URL da prévia; o `publicar.sh producao` troca pela do domínio.
 - `robots.txt`, `sitemap.xml` e `llms.txt` são gerados pelo `publicar.sh` (não ficam no repositório). Case novo entra sozinho no sitemap e no llms.txt, a partir do `<title>` e da description.
-- Scripts com `defer`; `_headers` com cabeçalhos de segurança e cache (fontes 1 ano, imagens 1 semana, css/js 1 hora).
+- Scripts com `defer` e sem CDN (nenhuma conexão a outro domínio antes de pintar).
+- Fundos em CSS (tapume, capas das placas, faixa do Rarus) levam a classe `fundo-adiado` e só baixam quando a seção chega a 800px da tela (`adiarFundos` em `comum.js`; depende da classe `js` posta no `<html>` por um script inline no `<head>`).
+- O `publicar.sh` põe `?v=<hash>` em todo CSS e JS, então o cache deles é de 1 ano sem risco de HTML novo com CSS velho. Fontes 1 ano, imagens 1 semana. Cabeçalhos de segurança no `_headers`.
+- Lighthouse celular em 01/12/2026 (mediana de 3): home 75 → 91, case Rarus 89 → 91; computador 98 a 100. O que sobra é o índice de velocidade (a cena do hero conta como "ainda carregando" enquanto anima) e o GSAP iniciando: tirar isso seria tirar a animação.
 
 
 ## Movimento
-GSAP 3.12.5 + ScrollTrigger + Lenis 1.1.13, pela CDN (cdnjs e jsdelivr). Sem eles, ou com `prefers-reduced-motion`, a página fica completa e parada (a cena do hero aparece pronta). Lenis é o único motor de rolagem suave; a cena do hero não suaviza de novo quando ele está ativo.
+GSAP 3.12.5 + ScrollTrigger + Lenis 1.1.13, servidos do próprio site (`js/vendor/`, baixados de cdnjs e jsdelivr). Sem eles, ou com `prefers-reduced-motion`, a página fica completa e parada (a cena do hero aparece pronta). Lenis é o único motor de rolagem suave; a cena do hero não suaviza de novo quando ele está ativo. O título do hero sobe palavra por palavra só com CSS (`.etapa__titulo--abre`, palavras já quebradas no HTML), para começar no primeiro quadro sem esperar o JS; o texto abaixo dele só desliza, sem fade.
 
 ## Rodar localmente
 ```bash

@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Térri | Estúdio de marketing imobiliário</title>
   <meta name="description" content="A Térri é um estúdio de marketing imobiliário. Branding, conteúdo, tráfego e landing pages para construtoras, incorporadoras e loteadoras. Toda venda começa no território.">
@@ -68,7 +69,7 @@
 
         <div class="cena__textos">
           <div class="etapa ativa" data-etapa="0">
-            <h1 class="etapa__titulo">Toda venda começa no território.</h1>
+            <h1 class="etapa__titulo etapa__titulo--abre"><span class="so-leitor">Toda venda começa no território.</span><span aria-hidden="true"><span class="palavra"><span style="--n:0">Toda</span></span> <span class="palavra"><span style="--n:1">venda</span></span> <span class="palavra"><span style="--n:2">começa</span></span> <span class="palavra"><span style="--n:3">no</span></span> <span class="palavra"><span style="--n:4">território.</span></span></span></h1>
             <p class="etapa__texto">A Térri é um estúdio de marketing imobiliário. Antes do prédio, lemos o chão: a cidade, o produto e as pessoas que vão morar ali.</p>
             <div class="etapa__acoes">
               <a href="#contato" class="botao">Fale com a Térri</a>
@@ -196,7 +197,7 @@
       </header>
       <div class="placas">
         <a class="placa" href="portfolio/rarus-by-salles">
-          <span class="placa__render" style="background-image:url('src/rarus/card-rarus.webp')"></span>
+          <span class="placa__render fundo-adiado" style="background-image:url('src/rarus/card-rarus.webp')"></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri deu nome e marca ao Rarus</p>
             <h3 class="placa__nome">Rarus by Salles</h3>
@@ -207,7 +208,7 @@
           </div>
         </a>
         <a class="placa" href="portfolio/impulsi-interlagos">
-          <span class="placa__render" style="background-image:url('src/impulsi/card-impulsi.webp')"></span>
+          <span class="placa__render fundo-adiado" style="background-image:url('src/impulsi/card-impulsi.webp')"></span>
           <div class="placa__painel">
             <p class="placa__faixa">Aqui a Térri apresentou a Impulsi a Rio Verde</p>
             <h3 class="placa__nome">Impulsi Interlagos</h3>
@@ -243,7 +244,7 @@
     </section>
 
     <!-- Clientes: tapume -->
-    <section class="tapume" id="parceiros">
+    <section class="tapume fundo-adiado" id="parceiros">
       <h2 class="tapume__titulo">Quem já construiu com a Térri</h2>
       <ul class="tapume__marcas">
         <li><img src="img/clientes/actual-lancamentos.png" alt="Actual Lançamentos Imobiliários" loading="lazy"></li>
@@ -356,9 +357,9 @@
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg>
   </a>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
   <script src="js/comum.js" defer></script>
   <script src="js/home.js" defer></script>
 </body>

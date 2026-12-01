@@ -1,5 +1,5 @@
 /* Térri: base de todas as páginas. Topo, menu, rolagem suave, entradas, curvas de nível e WhatsApp.
-   GSAP, ScrollTrigger e Lenis vêm da CDN; sem eles (ou com movimento reduzido) a página fica completa e parada. */
+   GSAP, ScrollTrigger e Lenis ficam em js/vendor/; sem eles (ou com movimento reduzido) a página fica completa e parada. */
 
 const semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const temGsap = !semMovimento && !!(window.gsap && window.ScrollTrigger);
@@ -181,6 +181,19 @@ function iniciarRodape() {
   obs.observe(svg);
 }
 
+/* Fundos em CSS baixam mesmo fora da tela; aqui só carregam quando a seção está a uns 800px de aparecer. */
+function adiarFundos() {
+  const els = document.querySelectorAll('.fundo-adiado');
+  if (!('IntersectionObserver' in window)) { els.forEach((el) => el.classList.add('perto')); return; }
+  const obs = new IntersectionObserver((itens) => itens.forEach((it) => {
+    if (!it.isIntersecting) return;
+    it.target.classList.add('perto');
+    obs.unobserve(it.target);
+  }), { rootMargin: '800px 0px' });
+  els.forEach((el) => obs.observe(el));
+}
+
 iniciarRolagem();
 iniciarTopo();
 iniciarRodape();
+adiarFundos();

@@ -26,6 +26,12 @@ if [ "$MODO" = producao ]; then
   grep -q 'ABRIR_WHATSAPP = true' "$D"/js/home.js || { echo "não achei ABRIR_WHATSAPP em js/home.js" >&2; exit 1; }
 fi
 
+# CSS e JS levam ?v=<hash do conteúdo>: cada publicação força o arquivo novo e o cache pode durar um ano
+for f in css/*.css js/*.js js/vendor/*.js; do
+  v=$(md5sum "$f" | cut -c1-8)
+  sed -i "s#\(\"\(\.\./\)\?$f\)\"#\1?v=$v\"#g" "$D"/index.html "$D"/portfolio/*.html
+done
+
 HOJE=$(date +%F)
 meta() { grep -oP "<meta name=\"description\" content=\"\K[^\"]+" "$1"; }
 titulo() { grep -oP '<title>\K[^<|]+' "$1" | sed 's/ *$//'; }
@@ -70,12 +76,12 @@ fi
   echo '  X-Frame-Options: SAMEORIGIN'
   echo '  Permissions-Policy: camera=(), microphone=(), geolocation=()'
   [ "$MODO" = previa ] && echo '  X-Robots-Tag: noindex, nofollow'
-  # nomes sem hash: fonte não muda; imagem pode ser trocada, então uma semana; css e js uma hora
+  # fonte não muda e css/js vão versionados (?v=): um ano; imagem pode ser trocada no mesmo nome, então uma semana
   printf '/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n'
+  printf '/css/*\n  Cache-Control: public, max-age=31536000, immutable\n'
+  printf '/js/*\n  Cache-Control: public, max-age=31536000, immutable\n'
   printf '/img/*\n  Cache-Control: public, max-age=604800\n'
   printf '/src/*\n  Cache-Control: public, max-age=604800\n'
-  printf '/css/*\n  Cache-Control: public, max-age=3600\n'
-  printf '/js/*\n  Cache-Control: public, max-age=3600\n'
 } > "$D/_headers"
 
 echo "montado em $D para $BASE"
